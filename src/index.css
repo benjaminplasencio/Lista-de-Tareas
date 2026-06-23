@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  --bg-dark: #07121f;
+  --surface: rgba(11, 21, 36, 0.94);
+  --surface-soft: rgba(13, 26, 47, 0.96);
+  --accent: #70a8ff;
+  --accent-soft: rgba(112, 168, 255, 0.16);
+  --text: #e7f3ff;
+  --muted: #9bb5d1;
+  --danger: #ff7a83;
+}
+
+body {
+  background: radial-gradient(circle at 15% 20%, rgba(112, 168, 255, 0.14), transparent 18%),
+    radial-gradient(circle at 85% 10%, rgba(112, 168, 255, 0.08), transparent 14%),
+    linear-gradient(180deg, #091426 0%, #06101d 100%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.app-futurista {
+  min-height: 100vh;
+}
+
+.futuro-container {
+  background: var(--surface-soft);
+  border: 1px solid rgba(112, 168, 255, 0.12);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.18);
+}
+
+.nota-card {
+  background: rgba(14, 25, 44, 0.96);
+  border: 1px solid rgba(112, 168, 255, 0.12);
+}
+
+.nota-card-importante {
+  background: linear-gradient(135deg, rgba(255, 104, 118, 0.95), rgba(178, 51, 70, 0.95));
+  border-color: rgba(255, 104, 118, 0.28);
+}
+
+.btn-neon {
+  border-color: rgba(112, 168, 255, 0.4);
+  color: #e7f3ff;
+  background: #1f4f8f;
+}
+
+.btn-neon:hover,
+.btn-neon:focus {
+  background: #3a6fd6;
+  color: #ffffff;
+}
+
+.input-dark {
+  background: rgba(14, 25, 44, 0.96);
+  border-color: rgba(112, 168, 255, 0.16);
+  color: var(--text);
+}
+
+.input-dark:focus {
+  border-color: rgba(112, 168, 255, 0.65);
+  box-shadow: 0 0 0 0.15rem rgba(112, 168, 255, 0.12);
+}
+
+.form-check-label,
+.nota-card p,
+.nota-card strong {
+  color: var(--text);
+}
+
+.card-title-futuro {
+  color: var(--accent);
+  letter-spacing: 0.02em;
+}
+
+.btn-close {
+  filter: none;
+}
